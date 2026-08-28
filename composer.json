@@ -1,0 +1,20 @@
+{
+	"name": "kanzoo/islamic-measures-calculator",
+	"description": "Official Sharia standards and live Zakat, Qurbani, Fitr & Fidya, Mahr and Safar calculators for WordPress.",
+	"type": "wordpress-plugin",
+	"license": "GPL-2.0-or-later",
+	"require": {
+		"php": ">=7.4"
+	},
+	"autoload": {
+		"psr-4": {
+			"ShariaBoard\\IslamicCalc\\": "src/"
+		}
+	},
+	"config": {
+		"optimize-autoloader": true
+	},
+	"scripts": {
+		"lint": "phpcs --standard=WordPress src"
+	}
+}

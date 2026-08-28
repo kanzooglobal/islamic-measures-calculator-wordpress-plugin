@@ -1,0 +1,19 @@
+# Composer
+/vendor/
+composer.lock
+
+# Node (only present if the frontend sources are added to this repo)
+/node_modules/
+
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+*.swp
+*~
+.idea/
+.vscode/
+
+# Local WordPress / tooling output
+.phpcs-cache
+.phpunit.result.cache
+*.log
