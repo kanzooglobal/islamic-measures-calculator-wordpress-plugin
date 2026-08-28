@@ -1,6 +1,6 @@
 === Islamic Measures & Calculator ===
 Contributors: kanzooglobal
-Tags: zakat, nisab, islamic, calculator, qurbani, fitr, fidya, mahr
+Tags: zakat, nisab, islamic, calculator, qurbani
 Requires at least: 6.0
 Tested up to: 6.7
 Requires PHP: 7.4
